@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#174f78">
+<title>Lombok Crop Explorer</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><div class="brand-mark">LC</div><div><h1>Lombok Crop Explorer</h1><p>Explore crop distribution and cultivation periods across Lombok</p></div></div></header>
+<main class="page-shell">
+<section class="control-panel">
+<div class="control-block"><label for="cropSelect">Explore crop distribution</label><select id="cropSelect" disabled><option>Loading crops…</option></select><p class="hint">Choose a crop to see kecamatan with cultivation records.</p></div>
+<div class="control-block"><label for="kecamatanSearch">Find a kecamatan</label><div class="search-row"><input id="kecamatanSearch" list="kecamatanOptions" placeholder="Type a kecamatan name…" autocomplete="off"><datalist id="kecamatanOptions"></datalist><button id="searchButton" class="button button-primary">Search</button></div><button id="resetButton" class="button button-secondary button-full">Show all kecamatan</button><p class="hint">You can also select a kecamatan directly on the map.</p></div>
+</section>
+<section class="map-card"><div class="section-heading"><div><h2>Crop distribution map</h2><p id="mapSubtitle">Loading map data…</p></div><span id="mapMode" class="mode-pill">All kecamatan</span></div><div id="map"></div><div class="legend"><span><i class="legend-dot crop-dot"></i>Crop recorded</span><span><i class="legend-dot no-record-dot"></i>No record</span><span><i class="legend-dot selected-dot"></i>Selected kecamatan</span></div></section>
+<section class="calendar-card"><div class="section-heading"><div><h2 id="calendarTitle">Cultivation calendar</h2><p id="calendarSubtitle">Select a kecamatan on the map or search for one to view its crop calendar.</p></div></div><div id="calendarContent" class="calendar-content"><div class="empty-state"><span class="empty-icon">▦</span><p>Your selected kecamatan’s cultivation calendar will appear here.</p></div></div><p class="data-note">Cultivation periods are based on the available dataset. “No record” does not necessarily mean a crop is absent.</p></section>
+<div id="statusMessage" class="status-message" role="status" aria-live="polite"></div>
+</main>
+<footer class="site-footer">Lombok Crop Explorer · Prototype for exploring kecamatan-level crop records</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<script src="js/app.js"></script>
+</body></html>
