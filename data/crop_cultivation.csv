@@ -1,0 +1,32 @@
+cultivation_id,kode_kec,kecamatan,crop_name,start_month,end_month
+CL0001,52.03.15,Sembalun,Cabai Merah Besar,12,5
+CL0002,52.03.15,Sembalun,Padi,12,4
+CL0003,52.02.06,Praya Timur,Tembakau,5,8
+CL0004,52.02.06,Praya Timur,Melon,1,12
+CL0005,52.03.20,Jerowaru,Semangka,5,9
+CL0006,52.02.04,Pujut,Padi,12,3
+CL0007,52.02.04,Pujut,Jagung,12,3
+CL0008,52.02.06,Praya Timur,Padi,12,3
+CL0009,52.03.20,Jerowaru,Padi,12,3
+CL0010,52.03.20,Jerowaru,Jagung,12,3
+CL0011,52.03.19,Sakra Barat,Padi,12,3
+CL0012,52.03.01,Keruak,Padi,12,3
+CL0013,52.03.18,Sakra Timur,Padi,12,3
+CL0014,52.03.18,Sakra Timur,Bawang Merah,12,2
+CL0015,52.03.17,Labuhan Haji,Padi,12,3
+CL0016,52.03.17,Labuhan Haji,Cabai Rawit,1,12
+CL0017,52.02.10,Praya Tengah,Padi,12,3
+CL0018,52.02.07,Janapria,Padi,12,3
+CL0019,52.02.09,Kopang,Padi,12,3
+CL0020,52.02.09,Kopang,Jagung,12,3
+CL0021,52.03.20,Jerowaru,Tembakau,5,8
+CL0022,52.02.04,Pujut,Tembakau,5,8
+CL0023,52.03.19,Sakra Barat,Tembakau,5,8
+CL0024,52.03.18,Sakra Timur,Tembakau,5,8
+CL0025,52.03.01,Keruak,Tembakau,5,8
+CL0026,52.03.17,Labuhan Haji,Tembakau,5,8
+CL0027,52.02.10,Praya Tengah,Tembakau,5,8
+CL0028,52.02.05,Praya Barat,Padi,12,3
+CL0029,52.02.05,Praya Barat,Tembakau,5,8
+CL0030,52.02.07,Janapria,Tembakau,5,8
+CL0031,52.02.09,Kopang,Tembakau,5,8
